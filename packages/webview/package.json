@@ -39,7 +39,7 @@
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
     "jsdom": "^31.0.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "reflect-metadata": "^0.2.2",
     "svelte": "^5",
