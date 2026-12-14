@@ -38,7 +38,7 @@
     "@types/humanize-duration": "^3.27.4",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "prettier": "^3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "reflect-metadata": "^0.2.2",
