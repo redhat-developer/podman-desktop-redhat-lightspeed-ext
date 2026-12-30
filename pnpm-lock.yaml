@@ -31,7 +31,8 @@ overrides:
   tinypool@<2.1.1: ^2.1.1
   source-map-js@^1: ^1.2.2
   cross-spawn@^7: ^7.1.2
-  tar@>=7.0.0 <8.0.0: ^8.0.0
+  tar@^7: ^8.1.9
+  tar@^8: ^8.1.9
   semver@^6: ^6.3.2
   semver@^7: ^7.8.6
 
@@ -2781,8 +2782,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@8.1.7:
-    resolution: {integrity: sha512-3UV/00hTZUoslA2syKZQlFlQwxNwy40Qcy3YCKBV3dOCkhbseSsF3GtTRXoFAoJXFtfm7QrBM0nkfj0CQED+AQ==}
+  tar@8.2.3:
+    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
   tinybench@6.2.5:
@@ -5059,7 +5060,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.7
+      tar: 8.2.3
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -5548,7 +5549,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@8.1.7: {}
+  tar@8.2.3: {}
 
   tinybench@6.2.5: {}
 
